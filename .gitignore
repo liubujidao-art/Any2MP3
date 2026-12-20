@@ -1,0 +1,12 @@
+# build toolchain and outputs
+.toolchain/
+build/
+.keystore/
+*.jks
+*.idsig
+*.log
+
+# generated test fixtures
+testdata/
+__pycache__/
+*.pyc

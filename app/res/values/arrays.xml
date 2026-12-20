@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="bitrate_entries">
+        <item>128 kbps · 体积小</item>
+        <item>192 kbps · 推荐</item>
+        <item>256 kbps · 高音质</item>
+        <item>320 kbps · 最高</item>
+    </string-array>
+</resources>

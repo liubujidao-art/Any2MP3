@@ -1,0 +1,26 @@
+THIRD-PARTY NOTICES
+===================
+
+1) jump3r / LAME
+---------------
+This app bundles a trimmed copy of jump3r 1.0.5, a pure-Java port of the
+LAME 3.98.4 MP3 encoder.
+
+  Project: https://codeberg.org/sciss/jump3r
+  Original: https://sourceforge.net/projects/jump3r/
+  License: GNU Lesser General Public License, version 2.1 (LGPL-2.1)
+
+The jump3r classes are used unmodified; only the desktop-only
+`de.sciss.jump3r.lowlevel` and command-line entry points are omitted from the
+APK. The full LGPL-2.1 text is available at:
+https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
+
+Source code for jump3r is available from the project link above. The Android
+wrapper written for this app (LameMp3Encoder.java) is provided in the project
+source tree alongside this notice.
+
+2) Android platform
+-------------------
+Audio decoding uses Android's MediaCodec / MediaExtractor framework.
+Metadata parsing and ID3v2.3 writing are original, dependency-free code in
+this project. No network access and no Android runtime permissions are used.

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">声渡 · 万能转 MP3</string>
+    <string name="header_title">声渡</string>
+    <string name="header_subtitle">任意音频 → MP3 · 封面歌词全保留</string>
+    <string name="header_badge">零权限 · 纯本地 · 完全免费</string>
+    <string name="section_pick">1  选择音频</string>
+    <string name="pick_hint">支持 MP3、FLAC、M4A/AAC、WAV、OGG/Opus、AMR、WMA、AIFF，以及网易云 NCM；可一次多选。文件只在本机处理。</string>
+    <string name="pick_button">选择音频文件</string>
+    <string name="clear_list">清空列表</string>
+    <string name="section_output">2  输出设置</string>
+    <string name="bitrate_label">MP3 音质</string>
+    <string name="lrc_label">同时导出 .lrc 歌词文件</string>
+    <string name="lrc_hint">歌词会同时写入 MP3 的 USLT 标签；勾选后再保存一份同名 .lrc，方便播放器显示。</string>
+    <string name="folder_button">选择保存文件夹</string>
+    <string name="folder_none">尚未选择；开始时会提示</string>
+    <string name="section_convert">3  开始转换</string>
+    <string name="convert_button">开始转换</string>
+    <string name="cancel_button">取消转换</string>
+    <string name="status_idle">选择音频和保存位置后即可开始。</string>
+    <string name="footer_note">全程离线，不联网、不上传、不申请存储权限。转换时请保持应用在前台。请仅转换你合法拥有的音乐。</string>
+    <string name="footer_license">关于与格式说明</string>
+    <string name="dialog_about_title">关于声渡</string>
+    <string name="dialog_about_message">声渡 · 万能转 MP3  1.0\n\n【支持的输入】\nMP3、FLAC（含 24 位/高采样率）、M4A/MP4/AAC、WAV（PCM/浮点）、OGG Vorbis、Opus、AMR、AIFF、WMA（取决于设备解码器），以及网易云音乐 NCM 加密缓存。\n\n【保留的内容】\n专辑封面、歌词（USLT）、标题、艺术家、专辑、专辑艺术家、作曲、流派、年份、音轨号/碟号、BPM、注释等。\n\n【零权限】\n通过系统文件选择器（SAF）读取文件和选择输出文件夹，不申请读取/写入存储、网络等任何敏感权限。\n\n【NCM 说明】\nNCM 解密完全在手机本地完成，不上传任何数据。请仅用于转换你合法获得的音乐，不要传播解密后的内容。\n\n【技术】\nFLAC 解码、ID3/OGG/MP4/WAV 标签解析、ID3v2.3 写入均为本项目原创；MP3 编码使用 jump3r（LAME 3.98.4 的纯 Java 移植版，LGPL-2.1）。\n\n本软件完全免费，无广告、无内购、无联网。</string>
+    <string name="dialog_ok">知道了</string>
+    <string name="need_files">请先选择至少一个音频文件。</string>
+    <string name="need_folder">请选择保存文件夹。</string>
+    <string name="unsupported">暂不支持该文件：%1$s</string>
+    <string name="duplicate">已在列表中：%1$s</string>
+    <string name="copying">正在读取文件…</string>
+    <string name="converting">正在转换 %1$d/%2$d：%3$s</string>
+    <string name="done_summary">完成：成功 %1$d 首，失败 %2$d 首。</string>
+    <string name="cancelled">已取消转换。</string>
+    <string name="folder_selected">保存到：%1$s</string>
+    <string name="folder_unknown">已选择保存文件夹</string>
+    <string name="file_count">%1$d 首</string>
+    <string name="file_size_unknown">未知大小</string>
+    <string name="log_prefix_ok">✓ </string>
+    <string name="log_prefix_fail">✗ </string>
+    <string name="log_prefix_info">· </string>
+    <string name="lrc_saved">歌词文件</string>
+</resources>
